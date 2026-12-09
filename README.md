@@ -224,7 +224,7 @@ Feel free to suggest other missing nice projects either by comments or pull requ
 
 * [Delphi wrapper for libdmtx](https://github.com/JanOosting/delphidmtx). `[Delphi]` Libdmtx is a software library that enables programs to read and write Data Matrix barcodes of the modern ECC200 variety. The library runs natively on several platforms and can be accessed by multiple languages using the libdmtx language wrappers
 
-* [jpx-pascal](https://github.com/m3repo/jpx-pascal). `[Delphi]` `[FPC]` JPEG 2000 decoder (JP2, J2K/J2C, JPX within Part 1) in pure Object Pascal, RTL only, no DLLs. Passes the ISO/IEC 15444-4 class 1 conformance tests, decodes with several threads, supports reduced resolution for thumbnails, and with limits for untrusted files.
+* [jpx-pascal](https://github.com/m3repo/jpx-pascal). `[Delphi]` `[FPC]` JPEG 2000 decoder (JP2, J2K/J2C, JPX within Part 1) in pure Object Pascal, RTL only, no DLLs. Passes the ISO/IEC 15444-4 class 1 conformance tests, decodes with several threads, supports reduced resolution for thumbnails and limits for untrusted files.
 
 ## Game dev ##
 
