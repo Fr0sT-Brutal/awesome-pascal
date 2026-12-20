@@ -399,6 +399,9 @@ Feel free to suggest other missing nice projects either by comments or pull requ
 
 * [Dext Framework](https://github.com/cesarliws/dext). `[Delphi]` Modern Full-Stack ecosystem for modern Delphi development. It brings the productivity and architectural patterns of frameworks like ASP.NET Core and Spring Boot to the native performance of Object Pascal.
 
+* [ZNetV2](https://github.com/PassByYou888/zNetV2). `[Delphi]` `[FPC]` Pure-Pascal networking and distributed application kernel integrating Z.Net protocol layer, C4 cluster framework, ZDB2 database and FS3 filesystem over the single CrossSocket-FPC interface (IOCP on Windows, epoll on Linux, kqueue on BSD/macOS).
+// *Dual Delphi and FPC/Lazarus support; includes 112 demo projects and 10 systematic docs. MIT licensed.*
+
 
 ## Cloud & remote services
 
