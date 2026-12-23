@@ -625,6 +625,7 @@ Feel free to suggest other missing nice projects either by comments or pull requ
 
 * [Form Designer component for Delphi (VCL)](https://github.com/havlicekp/form-designer). `[Delphi]` Form Designer (TFormDesigner) can be used to design and modify Delphi (VCL) forms at runtime. The behavior and appearance is similar to that of Delphi IDE.
 
+* [Z-Studio](https://github.com/PassByYou888/Z-Studio). `[FPC]` Windows desktop launcher and catalog for Pascal open-source repositories, demos, models and documentation, built with Lazarus/LCL and SQLite; supports search, one-click repository/model download, demo launch and JSON CLI output.
 
 ## Database ##
 
