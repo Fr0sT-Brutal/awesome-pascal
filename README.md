@@ -1354,3 +1354,5 @@ Feel free to suggest other missing nice projects either by comments or pull requ
 
 * [OpenAPI Client Generator](https://github.com/landgraf-dev/openapi-delphi-generator). `[Delphi]` Generate Delphi client SDKs for any REST API defined with the OpenAPI specification. This generator can read an OpenAPI document (from local file or URL) of a REST API and generate Delphi classes that you can use to invoke such REST API endpoints in a friendly way.
 // *Open source but requires commercial TMS BIZ library for build (trial version will do as well). Binaries are available*
+
+* [MCP File Tools](https://github.com/dimitar-grigorov/mcp-file-tools). `[any]` MCP server and plugin that lets AI coding agents (Claude Code, Codex) search and edit sources in ANSI code pages such as Windows-1251 and Windows-1252, and saves each file in the encoding it had.
