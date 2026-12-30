@@ -883,6 +883,8 @@ Feel free to suggest other missing nice projects either by comments or pull requ
 
 * [pas2js](https://gitlab.com/freepascal.org/fpc/pas2js), [docs](http://wiki.freepascal.org/pas2js). `[Delphi]` `[FPC]` An open source Pascal to JavaScript transpiler. It parses Object Pascal and emits JavaScript. The JavaScript is currently of level ECMAScript 5 and should run in any browser or in Node.js (target "nodejs"). Basically, Delphi 7 syntax is supported. Used in tools like TMS WebCore and Elevate Web Builder.
 
+* [gopas](https://github.com/leonhardholz/gopas). `[ISO 7185]` Standard Pascal to Go transpiler. Supports ISO 7185 Level 0 and Level 1, including conformant arrays and non-local goto, and is tested with the Pascal Validation Suite. Written in Go.
+
 
 ## Memory managers
 
