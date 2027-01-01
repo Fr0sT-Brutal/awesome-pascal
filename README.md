@@ -1304,6 +1304,8 @@ Feel free to suggest other missing nice projects either by comments or pull requ
 
 * [SonarDelphi](https://github.com/integrated-application-development/sonar-delphi). `[Delphi]` Static analyzer for the SonarQube code quality platform.
 
+* [drag-lint](https://github.com/Alexl-git/Delphi-RAG-Lint) ([Website](https://www.delphi-rag-lint.com)). `[Delphi]` Static analyzer, code index and refactoring tool for Delphi projects. Finds callers, shows what a change would affect, checks code and forms, and repairs many findings. Works offline as RAD Studio 13 plugin, VS Code extension, command line tool, language server (LSP) and MCP server for AI assistants.
+
 
 ## Setup
 
